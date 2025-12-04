@@ -1,0 +1,36 @@
+# Entorno virtual
+venv/
+.env/
+.venv/
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+dist/
+build/
+
+# Configuración de editores / IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Otros
+*.bak
+*.swp
+*.swo
